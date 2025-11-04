@@ -1,0 +1,23 @@
+[tool.poetry]
+name = "webapp-test"
+version = "0.1.0"
+description = "Mini application Flask + test Selenium démarrant Flask en thread (Poetry)"
+authors = ["Ton Nom <you@example.com>"]
+readme = "README.md"
+packages = [{ include = "webapp_test" }]
+
+[tool.poetry.dependencies]
+python = "^3.10"
+flask = "^3.0.0"
+selenium = "^4.38.0"
+webdriver-manager = "^4.0.0"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^8.3.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.pytest.ini_options]
+addopts = "-q"
